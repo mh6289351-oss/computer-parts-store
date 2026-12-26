@@ -14,7 +14,7 @@ export default function ProductDetail({params}: {params: {slug: string}}) {
     <Link href="/products" className="text-primary">← العودة للمنتجات</Link>
     <div className="grid lg:grid-cols-2 gap-8 my-8">
       <img src={product.images[0]} alt={product.name} className="w-full aspect-video object-cover rounded-2xl" />
-      <div><p className="text-muted-foreground">{product.brand?.name}</p><h1 className="text-3xl font-bold my-3">{product.name}</h1><p className="mb-4">{product.description}</p><p className="text-2xl text-primary font-bold mb-4">{formatPrice(product.price)}</p><AddToCart productId={product.id} name={product.name} stock={product.stock} />
+      <div><p className="text-muted-foreground">{product.brand?.name}</p><h1 className="text-3xl font-bold my-3">{product.name}</h1><p className="mb-4 whitespace-pre-line">{product.description}</p><p className="text-2xl text-primary font-bold mb-4">{formatPrice(product.price)}</p><AddToCart productId={product.id} name={product.name} stock={product.stock} />
       <dl className="mt-6 space-y-2">{Object.entries(product.specs || {}).map(([k,v]) => <div key={k} className="flex justify-between border-b border-border py-2"><dt>{k}</dt><dd>{String(v)}</dd></div>)}</dl></div>
     </div>
     <h2 className="text-xl font-bold mb-4">منتجات ذات صلة</h2><div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">{catalog.products.filter(p => p.categoryId === product.categoryId && p.id !== product.id).slice(0,4).map(p => <ProductCard key={p.id} product={p} />)}</div>
