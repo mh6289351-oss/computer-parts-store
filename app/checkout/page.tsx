@@ -27,6 +27,9 @@ export default function CheckoutPage() {
     const lines = items.map(i => `${i.product.name} × ${i.quantity} — ${formatPrice(i.product.price * i.quantity)}`)
     try {
       if (netlifyForms) {
+        const blueprint = await fetch("/order-capture.html", {cache:"no-store"})
+        const formHtml = await blueprint.text()
+        if (!blueprint.ok || formHtml.includes('data-netlify="true"') || !formHtml.includes('name="store-order"')) throw new Error("استقبال الطلبات غير متاح مؤقتًا. تواصل مع المتجر على واتساب.")
         const data = new URLSearchParams({"form-name":"store-order", "bot-field":"", reference:ref, "customer-name":name.trim(), phone:phone.trim(), address:address.trim(), notes:notes.trim(), items:lines.join("\n"), total:String(total)})
         const response = await fetch("/", {method:"POST", headers:{"Content-Type":"application/x-www-form-urlencoded"}, body:data.toString()})
         if (!response.ok) throw new Error("تعذر إرسال الطلب. حاول مرة أخرى.")
