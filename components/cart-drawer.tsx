@@ -14,6 +14,9 @@ export function CartDrawer() {
 
   useEffect(() => {
     load()
+    window.addEventListener("rtx-cart-change", load)
+    window.addEventListener("storage", load)
+    return () => { window.removeEventListener("rtx-cart-change", load); window.removeEventListener("storage", load) }
   }, [])
 
   async function load() {
@@ -32,6 +35,8 @@ export function CartDrawer() {
     if (qty <= 0) {
       await db.cartItem.delete({ where: { id } })
     } else {
+      const item = items.find(i => i.id === id)
+      if (!item || qty > item.product.stock) { toast({description: "الكمية غير متاحة", destructive: true}); return }
       await db.cartItem.update({ where: { id }, data: { quantity: qty } })
     }
     await load()
@@ -46,9 +51,7 @@ export function CartDrawer() {
   function checkout() { window.location.href = (process.env.NEXT_PUBLIC_BASE_PATH || "") + "/cart/"; setOpen(false) }
 
   const subtotal = items.reduce((a, b) => a + Number(b.product.price) * b.quantity, 0)
-  const shipping = 150
-  const tax = Math.round(subtotal * 0.14)
-  const total = subtotal + shipping + tax
+  const total = subtotal
 
   return (
     <>
@@ -132,8 +135,7 @@ export function CartDrawer() {
         <div className="p-6 border-t border-border bg-background">
           <div className="space-y-2 mb-6">
             <div className="flex justify-between text-sm"><span>المجموع الفرعي</span><span>{formatPrice(subtotal)}</span></div>
-            <div className="flex justify-between text-sm"><span>رسوم الشحن</span><span>{formatPrice(shipping)}</span></div>
-            <div className="flex justify-between text-sm text-muted-foreground"><span>الضريبة (14%)</span><span>{formatPrice(tax)}</span></div>
+            <p className="text-sm text-muted-foreground">الشحن يتم تأكيده مع المتجر.</p>
             <div className="flex justify-between text-base font-bold border-t pt-2"><span>المجموع الكلي</span><span>{formatPrice(total)}</span></div>
           </div>
           <button

@@ -13,7 +13,7 @@ type ProductInput = {
   featured?: boolean; active?: boolean; specs?: Record<string, string>
 }
 const seen = new Set<string>()
-const products = (entries as ProductInput[]).filter(p => p.active !== false).map((p): CatalogProduct => {
+const products = (entries as unknown as ProductInput[]).filter(p => p.active !== false).map((p): CatalogProduct => {
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(p.slug) || seen.has(p.slug)) throw new Error(`Invalid or duplicate product slug: ${p.slug}`)
   seen.add(p.slug)
   const category = data.categories.find(c => c.slug === p.category)

@@ -15,7 +15,8 @@
       "مزود الطاقة": "500W",
       "التخزين": "128GB NVMe + 500GB HDD",
       "الكيسة": "XIGMATEK SKY II"
-    }
+    },
+    "shortDesc": "تجميعة كمبيوتر · Ryzen 5 3600X"
   },
   {
     "slug": "kernel-6b15c79b82ef2",
@@ -33,7 +34,8 @@
       "مزود الطاقة": "600W",
       "التخزين": "128GB NVMe + 500GB HDD",
       "الكيسة": "XIGMATEK SKY M"
-    }
+    },
+    "shortDesc": "تجميعة كمبيوتر · Ryzen 3 3200G / Vega 8"
   },
   {
     "slug": "kernel-6b15c67a3a174",
@@ -51,7 +53,8 @@
       "مزود الطاقة": "500W",
       "التخزين": "128GB NVMe + 500GB HDD",
       "الكيسة": "RUIX 4 FAN ARGB"
-    }
+    },
+    "shortDesc": "تجميعة كمبيوتر · Ryzen 7 2700X"
   },
   {
     "slug": "kernel-6ac951a79f052",
@@ -69,7 +72,8 @@
       "مزود الطاقة": "600W",
       "التخزين": "128GB NVMe + 500GB HDD",
       "الكيسة": "XIGMATEK SKY M"
-    }
+    },
+    "shortDesc": "تجميعة كمبيوتر · Ryzen 5 2400G / Vega 11"
   },
   {
     "slug": "kernel-6ac94ecbd688f",
@@ -87,7 +91,8 @@
       "مزود الطاقة": "600W",
       "التخزين": "128GB NVMe + 500GB HDD",
       "الكيسة": "XIGMATEK SKY M"
-    }
+    },
+    "shortDesc": "تجميعة كمبيوتر · Ryzen 5 2600"
   },
   {
     "slug": "kernel-6ac94d91e0f61",
@@ -105,7 +110,8 @@
       "مزود الطاقة": "500W",
       "التخزين": "128GB NVMe + 500GB HDD",
       "الكيسة": "ARGB 4 fans"
-    }
+    },
+    "shortDesc": "تجميعة كمبيوتر · Ryzen 5 3600"
   },
   {
     "slug": "kernel-6b3010f7880b7",
@@ -115,7 +121,12 @@
     "price": 3800,
     "stock": 1,
     "image": "/product-images/kernel-6b3010f7880b7.webp",
-    "description": "RX 580 4GB SAPPHIRE"
+    "description": "كارت شاشة RX 580 4GB SAPPHIRE، بالمواصفات الموضحة أدناه.",
+    "specs": {
+      "الذاكرة": "4GB GDDR5",
+      "الإصدار": "Sapphire"
+    },
+    "shortDesc": "الذاكرة 4GB GDDR5 · الإصدار Sapphire"
   },
   {
     "slug": "kernel-6b30109a912a4",
@@ -125,7 +136,13 @@
     "price": 3800,
     "stock": 1,
     "image": "/product-images/kernel-6b30109a912a4.webp",
-    "description": "RX 580 4GB XFX – RGB FANS"
+    "description": "كارت شاشة RX 580 4GB XFX – RGB FANS، بالمواصفات الموضحة أدناه.",
+    "specs": {
+      "الذاكرة": "4GB GDDR5",
+      "المراوح": "RGB",
+      "الإصدار": "XFX"
+    },
+    "shortDesc": "الذاكرة 4GB GDDR5 · المراوح RGB"
   },
   {
     "slug": "kernel-6b301015d4426",
@@ -135,7 +152,12 @@
     "price": 4000,
     "stock": 1,
     "image": "/product-images/kernel-6b301015d4426.webp",
-    "description": "RX 580 4GB MSI GAMING X"
+    "description": "كارت شاشة RX 580 4GB MSI GAMING X، بالمواصفات الموضحة أدناه.",
+    "specs": {
+      "الذاكرة": "4GB GDDR5",
+      "التبريد": "Twin Frozr بمروحتين"
+    },
+    "shortDesc": "الذاكرة 4GB GDDR5 · التبريد Twin Frozr بمروحتين"
   },
   {
     "slug": "kernel-6b300fb080a9c",
@@ -145,7 +167,12 @@
     "price": 3900,
     "stock": 2,
     "image": "/product-images/kernel-6b300fb080a9c.webp",
-    "description": "RX 580 4GB MSI ARMOR"
+    "description": "كارت شاشة RX 580 4GB MSI ARMOR، بالمواصفات الموضحة أدناه.",
+    "specs": {
+      "الذاكرة": "4GB GDDR5",
+      "التبريد": "مروحتان"
+    },
+    "shortDesc": "الذاكرة 4GB GDDR5 · التبريد مروحتان"
   },
   {
     "slug": "kernel-6aff8f1a14629",
@@ -155,7 +182,13 @@
     "price": 6000,
     "stock": 3,
     "image": "/product-images/kernel-6aff8f1a14629.webp",
-    "description": "RX 590 8GB GME SAPPHIRE NITRO+ RGB (BOX)"
+    "description": "كارت شاشة RX 590 8GB GME SAPPHIRE NITRO+ RGB (BOX)، بالمواصفات الموضحة أدناه.",
+    "specs": {
+      "الذاكرة": "8GB GDDR5",
+      "الإصدار": "Sapphire Nitro+ RGB",
+      "العلبة": "موجودة حسب وصف المصدر"
+    },
+    "shortDesc": "الذاكرة 8GB GDDR5 · الإصدار Sapphire Nitro+ RGB"
   },
   {
     "slug": "kernel-6aff8e7730932",
@@ -165,7 +198,12 @@
     "price": 3200,
     "stock": 2,
     "image": "/product-images/kernel-6aff8e7730932.webp",
-    "description": "RX 470 4GB SAPPHIRE NITRO"
+    "description": "كارت شاشة RX 470 4GB SAPPHIRE NITRO، بالمواصفات الموضحة أدناه.",
+    "specs": {
+      "الذاكرة": "4GB GDDR5",
+      "مخرج العرض": "DVI"
+    },
+    "shortDesc": "الذاكرة 4GB GDDR5 · مخرج العرض DVI"
   },
   {
     "slug": "kernel-6aff8dfcf3737",
@@ -175,7 +213,13 @@
     "price": 4400,
     "stock": 5,
     "image": "/product-images/kernel-6aff8dfcf3737.webp",
-    "description": "RX 570 8GB SAPPHIRE NITRO PULSE"
+    "description": "كارت شاشة RX 570 8GB SAPPHIRE NITRO PULSE، بالمواصفات الموضحة أدناه.",
+    "specs": {
+      "الذاكرة": "8GB GDDR5",
+      "ناقل الذاكرة": "256-bit",
+      "وحدات المعالجة": "2048"
+    },
+    "shortDesc": "الذاكرة 8GB GDDR5 · ناقل الذاكرة 256-bit"
   },
   {
     "slug": "kernel-6a9ca898d8bc6",
@@ -185,7 +229,12 @@
     "price": 8700,
     "stock": 1,
     "image": "/product-images/kernel-6a9ca898d8bc6.webp",
-    "description": "GTX 1080 8GB PNY FOUNDERS EDITION"
+    "description": "كارت شاشة GTX 1080 8GB PNY FOUNDERS EDITION، بالمواصفات الموضحة أدناه.",
+    "specs": {
+      "الذاكرة": "8GB GDDR5X",
+      "الإصدار": "PNY Founders Edition"
+    },
+    "shortDesc": "الذاكرة 8GB GDDR5X · الإصدار PNY Founders Edition"
   },
   {
     "slug": "kernel-6b1347119db24",
@@ -195,7 +244,14 @@
     "price": 2900,
     "stock": 1,
     "image": "/product-images/kernel-6b1347119db24.webp",
-    "description": "ASUS PRIME A320M-K"
+    "description": "لوحة أم ASUS PRIME A320M-K، بالمواصفات الموضحة أدناه.",
+    "specs": {
+      "الشريحة": "AMD A320",
+      "المقبس": "AM4",
+      "الرام": "DDR4، شقّان",
+      "الحجم": "Micro-ATX"
+    },
+    "shortDesc": "الشريحة AMD A320 · المقبس AM4"
   },
   {
     "slug": "kernel-6b1346e7aa4b4",
@@ -205,7 +261,14 @@
     "price": 2900,
     "stock": 2,
     "image": "/product-images/kernel-6b1346e7aa4b4.webp",
-    "description": "A320 GIGABYTE"
+    "description": "لوحة أم A320 GIGABYTE، بالمواصفات الموضحة أدناه.",
+    "specs": {
+      "الشريحة": "AMD A320",
+      "المقبس": "AM4",
+      "الرام": "DDR4، شقّان",
+      "الحجم": "Micro-ATX"
+    },
+    "shortDesc": "الشريحة AMD A320 · المقبس AM4"
   },
   {
     "slug": "kernel-6b13467ec0727",
@@ -215,7 +278,14 @@
     "price": 4000,
     "stock": 2,
     "image": "/product-images/kernel-6b13467ec0727.webp",
-    "description": "ASROCK AB350 PRO4 GAMING"
+    "description": "لوحة أم ASROCK AB350 PRO4 GAMING، بالمواصفات الموضحة أدناه.",
+    "specs": {
+      "الشريحة": "AMD B350",
+      "المقبس": "AM4",
+      "الرام": "DDR4، 4 شقوق",
+      "الحجم": "ATX"
+    },
+    "shortDesc": "الشريحة AMD B350 · المقبس AM4"
   },
   {
     "slug": "kernel-6b134601599f0",
@@ -225,7 +295,13 @@
     "price": 3700,
     "stock": 2,
     "image": "/product-images/kernel-6b134601599f0.webp",
-    "description": "ASROCK B450M-HDV"
+    "description": "لوحة أم ASROCK B450M-HDV، بالمواصفات الموضحة أدناه.",
+    "specs": {
+      "الشريحة": "AMD B450",
+      "المقبس": "AM4",
+      "الرام": "DDR4، شقّان"
+    },
+    "shortDesc": "الشريحة AMD B450 · المقبس AM4"
   },
   {
     "slug": "kernel-6aa7262313a14",
@@ -235,7 +311,12 @@
     "price": 1700,
     "stock": 1,
     "image": "/product-images/kernel-6aa7262313a14.webp",
-    "description": "H110 جيل سادس🔻"
+    "description": "لوحة أم H110 جيل سادس🔻، بالمواصفات الموضحة أدناه.",
+    "specs": {
+      "الشريحة": "H110",
+      "الجيل المذكور": "الجيل السادس"
+    },
+    "shortDesc": "الشريحة H110 · الجيل المذكور الجيل السادس"
   },
   {
     "slug": "kernel-6b134838a1782",
@@ -245,7 +326,16 @@
     "price": 2600,
     "stock": 2,
     "image": "/product-images/kernel-6b134838a1782.webp",
-    "description": "AMD RYZEN 3 3200G"
+    "description": "معالج كمبيوتر AMD RYZEN 3 3200G، بالمواصفات الموضحة أدناه.",
+    "specs": {
+      "الأنوية": "4",
+      "الخيوط": "4",
+      "التردد الأساسي": "3.6GHz",
+      "أقصى تردد": "4.0GHz",
+      "الرسوميات المدمجة": "Radeon Vega 8",
+      "المقبس": "AM4"
+    },
+    "shortDesc": "الأنوية 4 · الخيوط 4"
   },
   {
     "slug": "kernel-6acf7962439a5",
@@ -255,7 +345,15 @@
     "price": 4300,
     "stock": 1,
     "image": "/product-images/kernel-6acf7962439a5.webp",
-    "description": "AMD Ryzen 5 3600X"
+    "description": "معالج كمبيوتر AMD Ryzen 5 3600X، بالمواصفات الموضحة أدناه.",
+    "specs": {
+      "الأنوية": "6",
+      "الخيوط": "12",
+      "التردد الأساسي": "3.8GHz",
+      "أقصى تردد": "4.4GHz",
+      "المقبس": "AM4"
+    },
+    "shortDesc": "الأنوية 6 · الخيوط 12"
   },
   {
     "slug": "kernel-6aba7aee29b79",
@@ -265,7 +363,16 @@
     "price": 2800,
     "stock": 1,
     "image": "/product-images/kernel-6aba7aee29b79.webp",
-    "description": "RYZEN 5 2600 +COOLER"
+    "description": "معالج كمبيوتر RYZEN 5 2600 +COOLER، بالمواصفات الموضحة أدناه.",
+    "specs": {
+      "الأنوية": "6",
+      "الخيوط": "12",
+      "التردد الأساسي": "3.4GHz",
+      "أقصى تردد": "3.9GHz",
+      "المقبس": "AM4",
+      "المبرد": "مرفق"
+    },
+    "shortDesc": "الأنوية 6 · الخيوط 12"
   },
   {
     "slug": "kernel-6ab99847b232d",
@@ -275,7 +382,17 @@
     "price": 2800,
     "stock": 1,
     "image": "/product-images/kernel-6ab99847b232d.webp",
-    "description": "AMD Ryzen 5 2400G +COOLER"
+    "description": "معالج كمبيوتر AMD Ryzen 5 2400G +COOLER، بالمواصفات الموضحة أدناه.",
+    "specs": {
+      "الأنوية": "4",
+      "الخيوط": "8",
+      "التردد الأساسي": "3.6GHz",
+      "أقصى تردد": "3.9GHz",
+      "الرسوميات المدمجة": "Radeon Vega 11",
+      "المقبس": "AM4",
+      "المبرد": "مرفق"
+    },
+    "shortDesc": "الأنوية 4 · الخيوط 8"
   },
   {
     "slug": "kernel-6aa5e967aa672",
@@ -285,7 +402,15 @@
     "price": 3700,
     "stock": 1,
     "image": "/product-images/kernel-6aa5e967aa672.webp",
-    "description": "ryzen 7 2700x"
+    "description": "معالج كمبيوتر ryzen 7 2700x، بالمواصفات الموضحة أدناه.",
+    "specs": {
+      "الأنوية": "8",
+      "الخيوط": "16",
+      "التردد الأساسي": "3.7GHz",
+      "أقصى تردد": "4.3GHz",
+      "المقبس": "AM4"
+    },
+    "shortDesc": "الأنوية 8 · الخيوط 16"
   },
   {
     "slug": "kernel-6aac1910c4366",
@@ -295,7 +420,13 @@
     "price": 5700,
     "stock": 1,
     "image": "/product-images/kernel-6aac1910c4366.webp",
-    "description": "RAM Corsair 16GB RGB 3600HZ BOX"
+    "description": "ذاكرة رام RAM Corsair 16GB RGB 3600HZ BOX، بالمواصفات الموضحة أدناه.",
+    "specs": {
+      "السعة": "16GB",
+      "السرعة": "3600MHz",
+      "الإضاءة": "RGB"
+    },
+    "shortDesc": "السعة 16GB · السرعة 3600MHz"
   },
   {
     "slug": "kernel-6afb533a9b40d",
@@ -305,7 +436,12 @@
     "price": 1700,
     "stock": 1,
     "image": "/product-images/kernel-6afb533a9b40d.webp",
-    "description": "COUGAR VTC 500W"
+    "description": "مزود طاقة COUGAR VTC 500W، بالمواصفات الموضحة أدناه.",
+    "specs": {
+      "القدرة": "500W",
+      "الكفاءة": "80 PLUS Bronze"
+    },
+    "shortDesc": "القدرة 500W · الكفاءة 80 PLUS Bronze"
   },
   {
     "slug": "kernel-6a9caa61456ee",
@@ -315,7 +451,11 @@
     "price": 1800,
     "stock": 3,
     "image": "/product-images/kernel-6a9caa61456ee.webp",
-    "description": "XIGMATEK 600 WATT NEW"
+    "description": "مزود طاقة XIGMATEK 600 WATT NEW، بالمواصفات الموضحة أدناه.",
+    "specs": {
+      "القدرة": "600W"
+    },
+    "shortDesc": "القدرة 600W"
   },
   {
     "slug": "kernel-6a9ca9ab9d8a7",
@@ -325,7 +465,11 @@
     "price": 1200,
     "stock": 7,
     "image": "/product-images/kernel-6a9ca9ab9d8a7.webp",
-    "description": "POWER 500 WATT"
+    "description": "مزود طاقة POWER 500 WATT، بالمواصفات الموضحة أدناه.",
+    "specs": {
+      "القدرة": "500W"
+    },
+    "shortDesc": "القدرة 500W"
   },
   {
     "slug": "kernel-6b004249ef34d",
@@ -335,7 +479,13 @@
     "price": 2900,
     "stock": 3,
     "image": "/product-images/kernel-6b004249ef34d.webp",
-    "description": "xigmatek sKy m +POWER 600WATT 80+"
+    "description": "كيسة كمبيوتر xigmatek sKy m +POWER 600WATT 80+، بالمواصفات الموضحة أدناه.",
+    "specs": {
+      "الكيسة": "Xigmatek Sky M",
+      "القدرة": "600W",
+      "الكفاءة": "80+"
+    },
+    "shortDesc": "الكيسة Xigmatek Sky M · القدرة 600W"
   },
   {
     "slug": "kernel-6af5958c45786",
@@ -345,7 +495,11 @@
     "price": 1000,
     "stock": 1,
     "image": "/product-images/kernel-6af5958c45786.webp",
-    "description": "thermaltake CASE"
+    "description": "كيسة كمبيوتر thermaltake CASE، بالمواصفات الموضحة أدناه.",
+    "specs": {
+      "المراوح": "مروحة واحدة"
+    },
+    "shortDesc": "المراوح مروحة واحدة"
   },
   {
     "slug": "kernel-6a9cad3c8d17d",
@@ -355,7 +509,13 @@
     "price": 2100,
     "stock": 3,
     "image": "/product-images/kernel-6a9cad3c8d17d.webp",
-    "description": "xigmatek sKy m without power suuply"
+    "description": "كيسة كمبيوتر xigmatek sKy m without power suuply، بالمواصفات الموضحة أدناه.",
+    "specs": {
+      "الكيسة": "Xigmatek Sky M",
+      "المراوح": "3 RGB",
+      "مزود الطاقة": "غير مرفق"
+    },
+    "shortDesc": "الكيسة Xigmatek Sky M · المراوح 3 RGB"
   },
   {
     "slug": "kernel-6a9cac70a313e",
@@ -365,6 +525,11 @@
     "price": 2300,
     "stock": 2,
     "image": "/product-images/kernel-6a9cac70a313e.webp",
-    "description": "كيسه فاضيه جيمنج"
+    "description": "كيسة كمبيوتر كيسه فاضيه جيمنج، بالمواصفات الموضحة أدناه.",
+    "specs": {
+      "المراوح": "4 ARGB",
+      "التحكم": "ريموت"
+    },
+    "shortDesc": "المراوح 4 ARGB · التحكم ريموت"
   }
 ]

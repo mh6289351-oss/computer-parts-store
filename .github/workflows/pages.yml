@@ -23,6 +23,7 @@ jobs:
       - run: npm ci
       - run: npm run build
         env:
+          NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION: ${{ vars.GOOGLE_SITE_VERIFICATION }}
           NEXT_PUBLIC_ORDER_API_URL: ${{ vars.ORDER_API_URL }}
           GITHUB_PAGES: 'true'
           NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}

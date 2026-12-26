@@ -11,6 +11,17 @@ function save(items: CartItem[]) {
   window.localStorage.setItem(key, JSON.stringify(items))
   window.dispatchEvent(new Event("rtx-cart-change"))
 }
+export function addProductToCart(productId: string): boolean {
+  const product = catalog.products.find(p => p.id === productId)
+  if (!product) return false
+  const items = read()
+  const existing = items.find(i => i.productId === productId)
+  if ((existing?.quantity || 0) >= product.stock) return false
+  if (existing) existing.quantity += 1
+  else items.push({id: product.id, productId: product.id, quantity: 1, product})
+  save(items)
+  return true
+}
 export const db = {
   product: { findUnique: async ({where}: any) => catalog.products.find(p => p.slug === where.slug || p.id === where.id) || null },
   cartItem: {

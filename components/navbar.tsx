@@ -36,7 +36,9 @@ export function Navbar() {
       } catch {}
     }
     load()
-    return () => { mounted = false }
+    window.addEventListener("rtx-cart-change", load)
+    window.addEventListener("storage", load)
+    return () => { mounted = false; window.removeEventListener("rtx-cart-change", load); window.removeEventListener("storage", load) }
   }, [])
 
   const addQuick = async (slug: string) => {

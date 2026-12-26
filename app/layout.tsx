@@ -14,6 +14,7 @@ export const metadata: Metadata = {
   title: { default: "Rtx-Store - متجر قطع الكمبيوتر", template: "%s | Rtx-Store" },
   alternates: { canonical: siteLink("/") },
   robots: { index: true, follow: true },
+  ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION ? { verification: { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION } } : {}),
   description: "متجر إلكتروني احترافي لبيع قطع الكمبيوتر بتصميم Gaming عصري",
 }
 
