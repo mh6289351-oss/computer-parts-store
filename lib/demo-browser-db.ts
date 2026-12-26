@@ -1,10 +1,10 @@
-import catalog from "./demo-catalog.json"
+import catalog from "./catalog"
 
 type CartItem = { id: string; productId: string; quantity: number; product: (typeof catalog.products)[number] }
 const key = "rtx-store-demo-cart"
 function read(): CartItem[] {
   if (typeof window === "undefined") return []
-  try { return JSON.parse(window.localStorage.getItem(key) || "[]") } catch { return [] }
+  try { const saved: CartItem[] = JSON.parse(window.localStorage.getItem(key) || "[]"); return saved.flatMap(item => { const product = catalog.products.find(p => p.id === item.productId); return product ? [{...item, product}] : [] }) } catch { return [] }
 }
 function save(items: CartItem[]) {
   if (typeof window === "undefined") return

@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation"
 import Link from "next/link"
-import catalog from "@/lib/demo-catalog.json"
+import catalog from "@/lib/catalog"
 import { ProductCard } from "@/components/product-card"
 import { formatPrice } from "@/lib/utils"
 import { AddToCart } from "@/components/add-to-cart"

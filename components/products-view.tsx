@@ -1,7 +1,7 @@
 "use client"
 import Link from "next/link"
 import { useRouter, useSearchParams } from "next/navigation"
-import catalog from "@/lib/demo-catalog.json"
+import catalog from "@/lib/catalog"
 import { ProductCard } from "@/components/product-card"
 
 export function ProductsView() {

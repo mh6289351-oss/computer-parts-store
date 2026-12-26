@@ -1,4 +1,4 @@
-import catalog from "@/lib/demo-catalog.json"
+import catalog from "@/lib/catalog"
 import Link from "next/link"
 
 import { ProductCard } from "@/components/product-card"
@@ -122,6 +122,7 @@ export default async function HomePage() {
  عرض الكل
             </Link>
           </div>
+          {featuredProducts.length === 0 && <p className="text-muted-foreground">لا توجد منتجات معروضة حاليًا.</p>}
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {featuredProducts.map((p) => (
               <ProductCard key={p.id} product={{...p, price: Number(p.price)}} />
