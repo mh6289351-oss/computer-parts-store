@@ -11,5 +11,16 @@ export default function PhotoCredits() {
       <p className="text-sm text-muted-foreground mt-1" dir="auto">{c.title} · {c.author}</p>
       <div className="flex gap-4 mt-3 text-sm text-primary"><a href={c.source}>الصورة الأصلية</a><a href={c.licenseUrl}>{c.license}</a></div>
     </article>)}</div>
+    <section className="mt-10">
+      <h2 className="text-xl font-bold mb-3">صور المنتجات</h2>
+      <article className="border border-border rounded-xl bg-card p-4">
+        <h3 className="font-semibold">AMD Ryzen 5 7600</h3>
+        <p className="text-sm text-muted-foreground mt-1">Photo: Rainer Knäpper (Smial). نسخة مصغّرة من الصورة الأصلية.</p>
+        <div className="flex gap-4 mt-3 text-sm text-primary">
+          <a href="https://commons.wikimedia.org/wiki/File:AMD_Ryzen_5_7600_top_IMGP6773_smial_wp.jpg">الصورة الأصلية</a>
+          <a href="https://artlibre.org/licence/lal/en/">Free Art License</a>
+        </div>
+      </article>
+    </section>
   </main>
 }
