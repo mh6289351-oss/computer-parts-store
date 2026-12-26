@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "slug": "ryzen-7600",
+    "name": "AMD Ryzen 5 7600",
+    "category": "cpu",
+    "brand": "AMD",
+    "price": 8500,
+    "stock": 10,
+    "image": "/product-images/ryzen-7600.jpg",
+    "description": "معالج سداسي الأنوية"
+  }
+]
