@@ -39,6 +39,20 @@
 - `case-cooling` الكيسات والتبريد
 - `accessories` الإكسسوارات
 
+## صور متعددة للمنتج
+
+ارفع الصور إلى `public/product-images/` ثم استخدم `images` بدل `image` داخل نفس المنتج.
+
+```json
+"images": [
+  "/product-images/ryzen-7600-front.jpg",
+  "/product-images/ryzen-7600-box.jpg",
+  "/product-images/ryzen-7600-back.jpg"
+]
+```
+
+أول صورة تظهر في بطاقة المنتج، وكل الصور تظهر في معرض صفحة التفاصيل. ضع فاصلة بعد `]` إذا كان هناك حقل بعدها. يمكنك الاستمرار باستخدام `image` للمنتج ذي الصورة الواحدة.
+
 ## التشغيل محليًا
 
 ثبّت Node.js ثم شغّل `npm ci` و`npm run dev` وافتح `http://localhost:3000`.

@@ -9,7 +9,7 @@ export type CatalogProduct = {
 }
 type ProductInput = {
   slug: string; name: string; category: string; price: number; stock: number
-  image?: string; brand?: string; description?: string; shortDesc?: string
+  image?: string; images?: string[]; brand?: string; description?: string; shortDesc?: string
   featured?: boolean; active?: boolean; specs?: Record<string, string>
 }
 const seen = new Set<string>()
@@ -20,10 +20,10 @@ const products = (entries as ProductInput[]).filter(p => p.active !== false).map
   if (!category || !p.name || !Number.isFinite(p.price) || p.price < 0 || !Number.isInteger(p.stock) || p.stock < 0) throw new Error(`Invalid product: ${p.slug}`)
   const brandName = p.brand || "غير محدد"
   const brand = data.brands.find(b => b.name.toLowerCase() === brandName.toLowerCase()) || {id: brandName, slug: brandName, name: brandName, image: ""}
-  const image = p.image || category.image
-  const imageUrl = image.startsWith("/") ? (process.env.NEXT_PUBLIC_BASE_PATH || "") + image : image
+  const sourceImages = p.images?.length ? p.images : [p.image || category.image]
+  const imageUrls = sourceImages.map(image => image.startsWith("/") ? (process.env.NEXT_PUBLIC_BASE_PATH || "") + image : image)
   return {id:p.slug, slug:p.slug, name:p.name, price:p.price, stock:p.stock, categoryId:category.id, brandId:brand.id,
-    category, brand, images:[imageUrl], description:p.description || p.name, shortDesc:p.shortDesc || p.description || "",
+    category, brand, images:imageUrls, description:p.description || p.name, shortDesc:p.shortDesc || p.description || "",
     featured:p.featured !== false, active:true, specs:p.specs || {}}
 })
 const catalog: { categories: CatalogCategory[]; brands: CatalogCategory[]; products: CatalogProduct[] } = {categories:data.categories, brands:data.brands, products}

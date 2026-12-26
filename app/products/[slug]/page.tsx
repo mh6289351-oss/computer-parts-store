@@ -1,3 +1,4 @@
+import { ProductGallery } from "@/components/product-gallery"
 import { notFound } from "next/navigation"
 import Link from "next/link"
 import catalog from "@/lib/catalog"
@@ -13,7 +14,7 @@ export default function ProductDetail({params}: {params: {slug: string}}) {
   return <main className="max-w-6xl mx-auto px-4 py-10 min-h-screen">
     <Link href="/products" className="text-primary">← العودة للمنتجات</Link>
     <div className="grid lg:grid-cols-2 gap-8 my-8">
-      <img src={product.images[0]} alt={product.name} className="w-full aspect-video object-cover rounded-2xl" />
+      <ProductGallery images={product.images} name={product.name} />
       <div><p className="text-muted-foreground">{product.brand?.name}</p><h1 className="text-3xl font-bold my-3">{product.name}</h1><p className="mb-4 whitespace-pre-line">{product.description}</p><p className="text-2xl text-primary font-bold mb-4">{formatPrice(product.price)}</p><AddToCart productId={product.id} name={product.name} stock={product.stock} />
       <dl className="mt-6 space-y-2">{Object.entries(product.specs || {}).map(([k,v]) => <div key={k} className="flex justify-between border-b border-border py-2"><dt>{k}</dt><dd>{String(v)}</dd></div>)}</dl></div>
     </div>
