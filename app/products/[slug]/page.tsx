@@ -1,3 +1,5 @@
+import type { Metadata } from "next"
+import { siteLink } from "@/lib/site"
 import { ProductGallery } from "@/components/product-gallery"
 import { notFound } from "next/navigation"
 import Link from "next/link"
@@ -6,6 +8,12 @@ import { ProductCard } from "@/components/product-card"
 import { formatPrice } from "@/lib/utils"
 import { AddToCart } from "@/components/add-to-cart"
 
+export function generateMetadata({params}: {params: {slug: string}}): Metadata {
+  const p = catalog.products.find(item => item.slug === params.slug)
+  if (!p) return {title: "المنتج غير متاح", robots: {index: false}}
+  const url = siteLink(`/products/${p.slug}`)
+  return {title: p.name, description: `${p.name} بسعر ${p.price} جنيه في RTX Store. ${p.description}`, alternates: {canonical: url}, openGraph: {title: p.name, description: `${p.name} - ${p.price} جنيه`, url, type: "website"}}
+}
 export function generateStaticParams() { return catalog.products.length ? catalog.products.map(p => ({ slug: p.slug })) : [{ slug: "unavailable" }] }
 
 export default function ProductDetail({params}: {params: {slug: string}}) {

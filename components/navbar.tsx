@@ -64,7 +64,7 @@ export function Navbar() {
             RTX
           </div>
           <Link href="/" className="ml-2 text-xl font-bold tracking-tight text-primary">
-            RTX Store
+            Rtx-Store
           </Link>
         </div>
 
@@ -81,7 +81,7 @@ export function Navbar() {
               {cat.name}
             </Link>
           ))}
-          <Link href="/build-pc" className="text-foreground hover:text-primary transition-colors flex items-center gap-1">
+          <Link href="/products?category=builds" className="text-foreground hover:text-primary transition-colors flex items-center gap-1">
             <LayoutGrid className="w-4 h-4" /> تجميع كمبيوتر
           </Link>
         </div>
@@ -136,7 +136,7 @@ export function Navbar() {
             ))}
           </div>
           <div className="pt-4 border-t border-border">
-            <Link href="/build-pc" className="block px-4 py-2 rounded-lg text-sm text-foreground hover:bg-secondary transition-colors flex items-center gap-2">
+            <Link href="/products?category=builds" className="block px-4 py-2 rounded-lg text-sm text-foreground hover:bg-secondary transition-colors flex items-center gap-2">
               <LayoutGrid className="w-4 h-4" /> تجميع كمبيوتر
             </Link>
             <Link href="/cart" className="block px-4 py-2 rounded-lg text-sm text-foreground hover:bg-secondary transition-colors flex items-center gap-2 justify-between">

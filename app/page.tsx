@@ -6,8 +6,8 @@ import { ArrowRight, Play, Monitor, Flame } from "lucide-react"
 
 const HERO_FEATURES = [
   { icon: Flame, label: "أداء فائق للألعاب", desc: "أحدث قطع الكمبيوتر بدعم 4K وRay Tracing" },
-  { icon: Monitor, label: "ضمان لمدة عامين", desc: "ضمان شامل على جميع المنتجات مع خدمة ما بعد البيع" },
-  { icon: Play, label: "شحن سريع", desc: "توصيل خلال 24-48 ساعة لجميع محافظات مصر" },
+  { icon: Monitor, label: "مواصفات المنتجات", desc: "تصفح تفاصيل القطع والتجميعات قبل الطلب" },
+  { icon: Play, label: "الطلب عبر واتساب", desc: "أرسل تفاصيل سلتك لتأكيد التوفر والتوصيل" },
 ]
 
 export default async function HomePage() {
@@ -32,7 +32,7 @@ export default async function HomePage() {
                 توصيل سريع جميع المحافظات
               </div>
               <h1 className="text-4xl md:text-6xl font-bold text-foreground tracking-tight mb-6 leading-tight">
-                RTX Store<span className="text-primary"> — متجرك للألعاب</span>
+                Rtx-Store<span className="text-primary"> — متجرك للألعاب</span>
               </h1>
               <p className="text-lg text-muted-foreground mb-8 max-w-lg leading-relaxed">
                 أحدث كروت الشاشة، المعالجات، اللوحات الأم، وقطع الألعاب بأسعار تنافسية بالجنيه المصري.
@@ -42,7 +42,7 @@ export default async function HomePage() {
                 <Link href="/products" className="flex-1 flex items-center justify-center py-4 px-8 rounded-xl bg-primary text-white text-lg font-semibold hover:bg-primary/90 transition-all shadow-lg shadow-primary/25">
                   استعرض المنتجات <ArrowRight className="ml-2 w-5 h-5" />
                 </Link>
-                <Link href="/build-pc" className="flex-1 flex items-center justify-center py-4 px-8 rounded-xl bg-secondary text-foreground text-lg font-semibold hover:bg-secondary/80 transition-all border border-border">
+                <Link href="/products?category=builds" className="flex-1 flex items-center justify-center py-4 px-8 rounded-xl bg-secondary text-foreground text-lg font-semibold hover:bg-secondary/80 transition-all border border-border">
                   تجميع كمبيوتر <Play className="ml-2 w-5 h-5" />
                 </Link>
               </div>

@@ -1,0 +1,2 @@
+export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://mh6289351-oss.github.io/computer-parts-store").replace(/\/+$/, "")
+export const siteLink = (path: string) => `${siteUrl}${path === "/" ? "/" : `/${path.replace(/^\/+|\/+$/g, "")}/`}`

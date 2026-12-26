@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { siteLink } from "@/lib/site"
 
 import "./globals.css"
 import { Navbar } from "@/components/navbar"
@@ -10,7 +11,9 @@ import "@/components/ui/sonner.css"
 
 
 export const metadata: Metadata = {
-  title: "RTX Store - متجر قطع الكمبيوتر",
+  title: { default: "Rtx-Store - متجر قطع الكمبيوتر", template: "%s | Rtx-Store" },
+  alternates: { canonical: siteLink("/") },
+  robots: { index: true, follow: true },
   description: "متجر إلكتروني احترافي لبيع قطع الكمبيوتر بتصميم Gaming عصري",
 }
 
