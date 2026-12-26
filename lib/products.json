@@ -20,10 +20,10 @@
     "stock": 2,
     "image": "/product-images/ryzen-3600.jpg",
     "description": "Cores / Threads: 6 cores / 12 threads
- Clocks: 3.6 GHz base / up to 4.2 GHz boost (unlocked for overclocking)
+ Clocks: 3.6 GHz base / up to 4.2 GHz boost 
 Cache: 3 MB L2 + 32 MB L3
 Socket & TDP: AM4, 65W default TDP (95°C max operating temp)
- Memory & PCIe: Dual-channel DDR4 up to 3200 MT/s; PCIe 4.0 support (platform-dependent)
- Graphics: No integrated graphics (discrete GPU required) with box"
+ Memory & PCIe: Dual-channel DDR4 up to 3200 MT/s; PCIe 4.0 support 
+ Graphics: No integrated graphics  with box"
   }
 ]
