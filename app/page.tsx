@@ -93,19 +93,17 @@ export default async function HomePage() {
               عرض الكل
             </Link>
           </div>
-          <div className="grid sm:grid-cols-3 lg:grid-cols-4 gap-4">
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 lg:gap-5">
             {categories.map((cat) => (
-              <Link
-                key={cat.slug}
-                href={`/products?category=${cat.slug}`}
-                className="group relative h-32 rounded-xl overflow-hidden border border-border bg-card hover:border-primary/50 transition-all"
-              >
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
-                {cat.image && (
-                  <img src={cat.image} alt={cat.name} className="w-full h-full object-cover opacity-40 group-hover:opacity-80 transition-opacity duration-500" />
-                )}
-                <div className="absolute bottom-0 left-0 right-0 p-4">
-                  <h3 className="font-semibold text-foreground">{cat.name}</h3>
+              <Link key={cat.slug} href={`/products?category=${cat.slug}`}
+                className="group overflow-hidden rounded-2xl border border-border bg-card hover:border-primary/70 transition-all hover:-translate-y-1 hover:shadow-lg hover:shadow-primary/10">
+                <div className="overflow-hidden aspect-[19/11] bg-[#17182d]">
+                  <img src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}${cat.image}`} alt={`رسمة ${cat.name}`}
+                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                </div>
+                <div className="flex items-center justify-between gap-2 px-4 py-3">
+                  <h3 className="font-semibold text-sm md:text-base text-foreground">{cat.name}</h3>
+                  <span aria-hidden="true" className="text-primary text-lg group-hover:-translate-x-1 transition-transform">←</span>
                 </div>
               </Link>
             ))}

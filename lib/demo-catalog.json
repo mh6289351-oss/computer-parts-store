@@ -3,49 +3,49 @@
     {
       "name": "كروت الشاشة",
       "slug": "gpu",
-      "image": "https://images.unsplash.com/photo-1593562570938-5550a7e7cb6e?w=400&q=80",
+      "image": "/categories/gpu.svg",
       "id": "gpu"
     },
     {
       "name": "المعالجات",
       "slug": "cpu",
-      "image": "https://images.unsplash.com/photo-1588882329439-092b09347c1a?w=400&q=80",
+      "image": "/categories/cpu.svg",
       "id": "cpu"
     },
     {
       "name": "اللوحات الأم",
       "slug": "motherboard",
-      "image": "https://images.unsplash.com/photo-1587203451678-5336e299e0f3?w=400&q=80",
+      "image": "/categories/motherboard.svg",
       "id": "motherboard"
     },
     {
       "name": "الرامات",
       "slug": "ram",
-      "image": "https://images.unsplash.com/photo-1591706830671-98fcd497103d?w=400&q=80",
+      "image": "/categories/ram.svg",
       "id": "ram"
     },
     {
       "name": "وحدات التخزين",
       "slug": "storage",
-      "image": "https://images.unsplash.com/photo-1588393726945-d48a367f1212?w=400&q=80",
+      "image": "/categories/storage.svg",
       "id": "storage"
     },
     {
       "name": "مزودات الطاقة",
       "slug": "psu",
-      "image": "https://images.unsplash.com/photo-1603491018927-a05317669c3b?w=400&q=80",
+      "image": "/categories/psu.svg",
       "id": "psu"
     },
     {
       "name": "الكيسات والتبريد",
       "slug": "case-cooling",
-      "image": "https://images.unsplash.com/photo-1587203451678-5336e299e0f3?w=400&q=80",
+      "image": "/categories/case-cooling.svg",
       "id": "case-cooling"
     },
     {
       "name": "الإكسسوارات",
       "slug": "accessories",
-      "image": "https://images.unsplash.com/photo-1587203451678-5336e299e0f3?w=400&q=80",
+      "image": "/categories/accessories.svg",
       "id": "accessories"
     }
   ],
