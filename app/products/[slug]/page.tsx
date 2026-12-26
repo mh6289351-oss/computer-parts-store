@@ -5,11 +5,11 @@ import { ProductCard } from "@/components/product-card"
 import { formatPrice } from "@/lib/utils"
 import { AddToCart } from "@/components/add-to-cart"
 
-export function generateStaticParams() { return catalog.products.map(p => ({ slug: p.slug })) }
+export function generateStaticParams() { return catalog.products.length ? catalog.products.map(p => ({ slug: p.slug })) : [{ slug: "unavailable" }] }
 
 export default function ProductDetail({params}: {params: {slug: string}}) {
   const product = catalog.products.find(p => p.slug === params.slug)
-  if (!product) return notFound()
+  if (!product) return <main className="max-w-4xl mx-auto px-4 py-16 min-h-screen"><p>المنتج غير متاح حاليًا.</p><Link href="/products" className="text-primary">العودة للمنتجات</Link></main>
   return <main className="max-w-6xl mx-auto px-4 py-10 min-h-screen">
     <Link href="/products" className="text-primary">← العودة للمنتجات</Link>
     <div className="grid lg:grid-cols-2 gap-8 my-8">
