@@ -97,9 +97,9 @@ export default async function HomePage() {
             {categories.map((cat) => (
               <Link key={cat.slug} href={`/products?category=${cat.slug}`}
                 className="group overflow-hidden rounded-2xl border border-border bg-card hover:border-primary/70 transition-all hover:-translate-y-1 hover:shadow-lg hover:shadow-primary/10">
-                <div className="overflow-hidden aspect-[19/11] bg-[#17182d]">
+                <div className="relative overflow-hidden aspect-[19/11] bg-[radial-gradient(ellipse_at_50%_45%,#39345c_0%,#24233d_52%,#17182d_100%)]">
                   <img src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}${cat.image}`} alt={`رسمة ${cat.name}`}
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                    className={`w-full h-full transition-transform duration-500 group-hover:scale-105 ${cat.slug === "accessories" ? "object-cover" : "object-contain p-4 md:p-5"}`} />
                 </div>
                 <div className="flex items-center justify-between gap-2 px-4 py-3">
                   <h3 className="font-semibold text-sm md:text-base text-foreground">{cat.name}</h3>
@@ -107,7 +107,8 @@ export default async function HomePage() {
                 </div>
               </Link>
             ))}
-          </div>
+            <Link href="/photo-credits" className="inline-block mt-4 text-xs text-muted-foreground hover:text-primary">مصادر الصور وتراخيصها</Link>
+        </div>
         </div>
       </section>
 

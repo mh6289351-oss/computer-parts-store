@@ -3,49 +3,49 @@
     {
       "name": "كروت الشاشة",
       "slug": "gpu",
-      "image": "/categories/gpu.svg",
+      "image": "/category-photos/gpu.webp",
       "id": "gpu"
     },
     {
       "name": "المعالجات",
       "slug": "cpu",
-      "image": "/categories/cpu.svg",
+      "image": "/category-photos/cpu.webp",
       "id": "cpu"
     },
     {
       "name": "اللوحات الأم",
       "slug": "motherboard",
-      "image": "/categories/motherboard.svg",
+      "image": "/category-photos/motherboard.webp",
       "id": "motherboard"
     },
     {
       "name": "الرامات",
       "slug": "ram",
-      "image": "/categories/ram.svg",
+      "image": "/category-photos/ram.webp",
       "id": "ram"
     },
     {
       "name": "وحدات التخزين",
       "slug": "storage",
-      "image": "/categories/storage.svg",
+      "image": "/category-photos/storage.webp",
       "id": "storage"
     },
     {
       "name": "مزودات الطاقة",
       "slug": "psu",
-      "image": "/categories/psu.svg",
+      "image": "/category-photos/psu.webp",
       "id": "psu"
     },
     {
       "name": "الكيسات والتبريد",
       "slug": "case-cooling",
-      "image": "/categories/case-cooling.svg",
+      "image": "/category-photos/case-cooling.webp",
       "id": "case-cooling"
     },
     {
       "name": "الإكسسوارات",
       "slug": "accessories",
-      "image": "/categories/accessories.svg",
+      "image": "/category-photos/accessories.webp",
       "id": "accessories"
     }
   ],
