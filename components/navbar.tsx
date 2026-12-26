@@ -8,6 +8,7 @@ import { cn } from "@/lib/utils"
 import { useToast } from "@/components/ui/sonner"
 
 const CATEGORIES = [
+  { name: "تجميعات الكمبيوتر", slug: "builds" },
   { name: "كروت الشاشة", slug: "gpu" },
   { name: "المعالجات", slug: "cpu" },
   { name: "اللوحات الأم", slug: "motherboard" },

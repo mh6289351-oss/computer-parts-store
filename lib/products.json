@@ -1,31 +1,370 @@
 [
   {
-    "slug": "ryzen-7600",
-    "name": "AMD Ryzen 5 7600",
-    "category": "cpu",
+    "slug": "kernel-6b15d1ae86508",
+    "name": "تجميعه RYZEN 5 3600X",
+    "category": "builds",
     "brand": "AMD",
-    "price": 8500,
-    "stock": 10,
-    "image": "/product-images/ryzen-7600.jpg",
-    "description": "معالج سداسي الأنوية"
+    "price": 14500,
+    "stock": 1,
+    "image": "/product-images/kernel-6b15d1ae86508.webp",
+    "description": "تجميعة كمبيوتر بمواصفات القطع الموضحة أدناه.",
+    "specs": {
+      "المعالج": "Ryzen 5 3600X",
+      "اللوحة الأم": "ASUS PRIME B350 GAMING",
+      "الرام": "8GB DDR4",
+      "مزود الطاقة": "500W",
+      "التخزين": "128GB NVMe + 500GB HDD",
+      "الكيسة": "XIGMATEK SKY II"
+    }
   },
   {
-    "slug": "ryzen-3600",
-    "name": "AMD Ryzen 5 3600",
-    "category": "cpu",
+    "slug": "kernel-6b15c79b82ef2",
+    "name": "تجميعة RYZEN 3 3200G",
+    "category": "builds",
     "brand": "AMD",
-    "price": 3500,
-    "stock": 2,
-    "image": "/product-images/ryzen-3600.jpeg",
-    "description": "Cores / Threads: 6 / 12\nClocks: 3.6 GHz to 4.2 GHz\nCache: 3 MB L2 + 32 MB L3\nSocket: AM4\nTDP: 65W\nMemory: DDR4 3200 MHz\nGraphics: No integrated graphics"
+    "price": 11800,
+    "stock": 1,
+    "image": "/product-images/kernel-6b15c79b82ef2.webp",
+    "description": "تجميعة كمبيوتر بمواصفات القطع الموضحة أدناه.",
+    "specs": {
+      "المعالج": "Ryzen 3 3200G / Vega 8",
+      "اللوحة الأم": "A320",
+      "الرام": "8GB DDR4",
+      "مزود الطاقة": "600W",
+      "التخزين": "128GB NVMe + 500GB HDD",
+      "الكيسة": "XIGMATEK SKY M"
+    }
   },
   {
-    "slug": "ryzen-2200",
-    "name": "AMD Ryzen 5 2200",
+    "slug": "kernel-6b15c67a3a174",
+    "name": "تجميعة RYZEN 7 2700X 🔥",
+    "category": "builds",
+    "brand": "AMD",
+    "price": 14800,
+    "stock": 1,
+    "image": "/product-images/kernel-6b15c67a3a174.webp",
+    "description": "تجميعة كمبيوتر بمواصفات القطع الموضحة أدناه.",
+    "specs": {
+      "المعالج": "Ryzen 7 2700X",
+      "اللوحة الأم": "ASROCK AB350 PRO4 GAMING",
+      "الرام": "8GB DDR4",
+      "مزود الطاقة": "500W",
+      "التخزين": "128GB NVMe + 500GB HDD",
+      "الكيسة": "RUIX 4 FAN ARGB"
+    }
+  },
+  {
+    "slug": "kernel-6ac951a79f052",
+    "name": "تجميعة Gaming Ryzen 5 2400G",
+    "category": "builds",
+    "brand": "AMD",
+    "price": 12299,
+    "stock": 1,
+    "image": "/product-images/kernel-6ac951a79f052.webp",
+    "description": "تجميعة كمبيوتر بمواصفات القطع الموضحة أدناه.",
+    "specs": {
+      "المعالج": "Ryzen 5 2400G / Vega 11",
+      "اللوحة الأم": "A320",
+      "الرام": "8GB",
+      "مزود الطاقة": "600W",
+      "التخزين": "128GB NVMe + 500GB HDD",
+      "الكيسة": "XIGMATEK SKY M"
+    }
+  },
+  {
+    "slug": "kernel-6ac94ecbd688f",
+    "name": "🔥 تجميعة RYZEN 5 2600",
+    "category": "builds",
+    "brand": "AMD",
+    "price": 12299,
+    "stock": 1,
+    "image": "/product-images/kernel-6ac94ecbd688f.webp",
+    "description": "تجميعة كمبيوتر بمواصفات القطع الموضحة أدناه.",
+    "specs": {
+      "المعالج": "Ryzen 5 2600",
+      "اللوحة الأم": "A320",
+      "الرام": "8GB DDR4",
+      "مزود الطاقة": "600W",
+      "التخزين": "128GB NVMe + 500GB HDD",
+      "الكيسة": "XIGMATEK SKY M"
+    }
+  },
+  {
+    "slug": "kernel-6ac94d91e0f61",
+    "name": "🔥 تجميعة RYZEN 5 3600",
+    "category": "builds",
+    "brand": "AMD",
+    "price": 14300,
+    "stock": 1,
+    "image": "/product-images/kernel-6ac94d91e0f61.webp",
+    "description": "تجميعة كمبيوتر بمواصفات القطع الموضحة أدناه.",
+    "specs": {
+      "المعالج": "Ryzen 5 3600",
+      "اللوحة الأم": "ASUS PRIME B350 GAMING",
+      "الرام": "8GB DDR4",
+      "مزود الطاقة": "500W",
+      "التخزين": "128GB NVMe + 500GB HDD",
+      "الكيسة": "ARGB 4 fans"
+    }
+  },
+  {
+    "slug": "kernel-6b3010f7880b7",
+    "name": "RX 580 4GB SAPPHIRE",
+    "category": "gpu",
+    "brand": "SAPPHIRE",
+    "price": 3800,
+    "stock": 1,
+    "image": "/product-images/kernel-6b3010f7880b7.webp",
+    "description": "RX 580 4GB SAPPHIRE"
+  },
+  {
+    "slug": "kernel-6b30109a912a4",
+    "name": "RX 580 4GB XFX – RGB FANS",
+    "category": "gpu",
+    "brand": "XFX",
+    "price": 3800,
+    "stock": 1,
+    "image": "/product-images/kernel-6b30109a912a4.webp",
+    "description": "RX 580 4GB XFX – RGB FANS"
+  },
+  {
+    "slug": "kernel-6b301015d4426",
+    "name": "RX 580 4GB MSI GAMING X",
+    "category": "gpu",
+    "brand": "MSI",
+    "price": 4000,
+    "stock": 1,
+    "image": "/product-images/kernel-6b301015d4426.webp",
+    "description": "RX 580 4GB MSI GAMING X"
+  },
+  {
+    "slug": "kernel-6b300fb080a9c",
+    "name": "RX 580 4GB MSI ARMOR",
+    "category": "gpu",
+    "brand": "MSI",
+    "price": 3900,
+    "stock": 2,
+    "image": "/product-images/kernel-6b300fb080a9c.webp",
+    "description": "RX 580 4GB MSI ARMOR"
+  },
+  {
+    "slug": "kernel-6aff8f1a14629",
+    "name": "RX 590 8GB GME SAPPHIRE NITRO+ RGB (BOX)",
+    "category": "gpu",
+    "brand": "SAPPHIRE",
+    "price": 6000,
+    "stock": 3,
+    "image": "/product-images/kernel-6aff8f1a14629.webp",
+    "description": "RX 590 8GB GME SAPPHIRE NITRO+ RGB (BOX)"
+  },
+  {
+    "slug": "kernel-6aff8e7730932",
+    "name": "RX 470 4GB SAPPHIRE NITRO",
+    "category": "gpu",
+    "brand": "SAPPHIRE",
+    "price": 3200,
+    "stock": 2,
+    "image": "/product-images/kernel-6aff8e7730932.webp",
+    "description": "RX 470 4GB SAPPHIRE NITRO"
+  },
+  {
+    "slug": "kernel-6aff8dfcf3737",
+    "name": "RX 570 8GB SAPPHIRE NITRO PULSE",
+    "category": "gpu",
+    "brand": "SAPPHIRE",
+    "price": 4400,
+    "stock": 5,
+    "image": "/product-images/kernel-6aff8dfcf3737.webp",
+    "description": "RX 570 8GB SAPPHIRE NITRO PULSE"
+  },
+  {
+    "slug": "kernel-6a9ca898d8bc6",
+    "name": "GTX 1080 8GB PNY FOUNDERS EDITION",
+    "category": "gpu",
+    "brand": "PNY",
+    "price": 8700,
+    "stock": 1,
+    "image": "/product-images/kernel-6a9ca898d8bc6.webp",
+    "description": "GTX 1080 8GB PNY FOUNDERS EDITION"
+  },
+  {
+    "slug": "kernel-6b1347119db24",
+    "name": "ASUS PRIME A320M-K",
+    "category": "motherboard",
+    "brand": "ASUS",
+    "price": 2900,
+    "stock": 1,
+    "image": "/product-images/kernel-6b1347119db24.webp",
+    "description": "ASUS PRIME A320M-K"
+  },
+  {
+    "slug": "kernel-6b1346e7aa4b4",
+    "name": "A320 GIGABYTE",
+    "category": "motherboard",
+    "brand": "GIGABYTE",
+    "price": 2900,
+    "stock": 2,
+    "image": "/product-images/kernel-6b1346e7aa4b4.webp",
+    "description": "A320 GIGABYTE"
+  },
+  {
+    "slug": "kernel-6b13467ec0727",
+    "name": "ASROCK AB350 PRO4 GAMING",
+    "category": "motherboard",
+    "brand": "ASROCK",
+    "price": 4000,
+    "stock": 2,
+    "image": "/product-images/kernel-6b13467ec0727.webp",
+    "description": "ASROCK AB350 PRO4 GAMING"
+  },
+  {
+    "slug": "kernel-6b134601599f0",
+    "name": "ASROCK B450M-HDV",
+    "category": "motherboard",
+    "brand": "ASROCK",
+    "price": 3700,
+    "stock": 2,
+    "image": "/product-images/kernel-6b134601599f0.webp",
+    "description": "ASROCK B450M-HDV"
+  },
+  {
+    "slug": "kernel-6aa7262313a14",
+    "name": "H110 جيل سادس🔻",
+    "category": "motherboard",
+    "brand": "Intel",
+    "price": 1700,
+    "stock": 1,
+    "image": "/product-images/kernel-6aa7262313a14.webp",
+    "description": "H110 جيل سادس🔻"
+  },
+  {
+    "slug": "kernel-6b134838a1782",
+    "name": "AMD RYZEN 3 3200G",
     "category": "cpu",
     "brand": "AMD",
-    "price": 3500,
+    "price": 2600,
     "stock": 2,
-    "description": "Cores / Threads: 6 / 12\nClocks: 3.6 GHz to 4.2 GHz\nCache: 3 MB L2 + 32 MB L3\nSocket: AM4\nTDP: 65W\nMemory: DDR4 3200 MHz\nGraphics: No integrated graphics"
+    "image": "/product-images/kernel-6b134838a1782.webp",
+    "description": "AMD RYZEN 3 3200G"
+  },
+  {
+    "slug": "kernel-6acf7962439a5",
+    "name": "AMD Ryzen 5 3600X",
+    "category": "cpu",
+    "brand": "AMD",
+    "price": 4300,
+    "stock": 1,
+    "image": "/product-images/kernel-6acf7962439a5.webp",
+    "description": "AMD Ryzen 5 3600X"
+  },
+  {
+    "slug": "kernel-6aba7aee29b79",
+    "name": "RYZEN 5 2600 +COOLER",
+    "category": "cpu",
+    "brand": "AMD",
+    "price": 2800,
+    "stock": 1,
+    "image": "/product-images/kernel-6aba7aee29b79.webp",
+    "description": "RYZEN 5 2600 +COOLER"
+  },
+  {
+    "slug": "kernel-6ab99847b232d",
+    "name": "AMD Ryzen 5 2400G +COOLER",
+    "category": "cpu",
+    "brand": "AMD",
+    "price": 2800,
+    "stock": 1,
+    "image": "/product-images/kernel-6ab99847b232d.webp",
+    "description": "AMD Ryzen 5 2400G +COOLER"
+  },
+  {
+    "slug": "kernel-6aa5e967aa672",
+    "name": "ryzen 7 2700x",
+    "category": "cpu",
+    "brand": "AMD",
+    "price": 3700,
+    "stock": 1,
+    "image": "/product-images/kernel-6aa5e967aa672.webp",
+    "description": "ryzen 7 2700x"
+  },
+  {
+    "slug": "kernel-6aac1910c4366",
+    "name": "RAM Corsair 16GB RGB 3600HZ BOX",
+    "category": "ram",
+    "brand": "CORSAIR",
+    "price": 5700,
+    "stock": 1,
+    "image": "/product-images/kernel-6aac1910c4366.webp",
+    "description": "RAM Corsair 16GB RGB 3600HZ BOX"
+  },
+  {
+    "slug": "kernel-6afb533a9b40d",
+    "name": "COUGAR VTC 500W",
+    "category": "psu",
+    "brand": "COUGAR",
+    "price": 1700,
+    "stock": 1,
+    "image": "/product-images/kernel-6afb533a9b40d.webp",
+    "description": "COUGAR VTC 500W"
+  },
+  {
+    "slug": "kernel-6a9caa61456ee",
+    "name": "XIGMATEK 600 WATT NEW",
+    "category": "psu",
+    "brand": "XIGMATEK",
+    "price": 1800,
+    "stock": 3,
+    "image": "/product-images/kernel-6a9caa61456ee.webp",
+    "description": "XIGMATEK 600 WATT NEW"
+  },
+  {
+    "slug": "kernel-6a9ca9ab9d8a7",
+    "name": "POWER 500 WATT",
+    "category": "psu",
+    "brand": "غير محدد",
+    "price": 1200,
+    "stock": 7,
+    "image": "/product-images/kernel-6a9ca9ab9d8a7.webp",
+    "description": "POWER 500 WATT"
+  },
+  {
+    "slug": "kernel-6b004249ef34d",
+    "name": "xigmatek sKy m +POWER 600WATT 80+",
+    "category": "case-cooling",
+    "brand": "XIGMATEK",
+    "price": 2900,
+    "stock": 3,
+    "image": "/product-images/kernel-6b004249ef34d.webp",
+    "description": "xigmatek sKy m +POWER 600WATT 80+"
+  },
+  {
+    "slug": "kernel-6af5958c45786",
+    "name": "thermaltake CASE",
+    "category": "case-cooling",
+    "brand": "THERMALTAKE",
+    "price": 1000,
+    "stock": 1,
+    "image": "/product-images/kernel-6af5958c45786.webp",
+    "description": "thermaltake CASE"
+  },
+  {
+    "slug": "kernel-6a9cad3c8d17d",
+    "name": "xigmatek sKy m without power suuply",
+    "category": "case-cooling",
+    "brand": "XIGMATEK",
+    "price": 2100,
+    "stock": 3,
+    "image": "/product-images/kernel-6a9cad3c8d17d.webp",
+    "description": "xigmatek sKy m without power suuply"
+  },
+  {
+    "slug": "kernel-6a9cac70a313e",
+    "name": "كيسه فاضيه جيمنج",
+    "category": "case-cooling",
+    "brand": "غير محدد",
+    "price": 2300,
+    "stock": 2,
+    "image": "/product-images/kernel-6a9cac70a313e.webp",
+    "description": "كيسه فاضيه جيمنج"
   }
 ]

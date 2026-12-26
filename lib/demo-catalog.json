@@ -1,6 +1,12 @@
 {
   "categories": [
     {
+      "name": "تجميعات الكمبيوتر",
+      "slug": "builds",
+      "id": "builds",
+      "image": "/product-images/kernel-6b15d1ae86508.webp"
+    },
+    {
       "name": "كروت الشاشة",
       "slug": "gpu",
       "image": "/category-photos/gpu.webp",
