@@ -1,0 +1,12 @@
+.sonner-toaster {
+  --sonner-toaster-color: #ffffff;
+  --sonner-toaster-background: #111111;
+  --sonner-toaster-border-color: #2a2a2a;
+  --sonner-toaster-close-color: #a1a1aa;
+  --sonner-toaster-description-color: #a1a1aa;
+  --sonner-toaster-title-color: #ffffff;
+  border-radius: var(--radius);
+  border: 1px solid var(--sonner-toaster-border-color);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
