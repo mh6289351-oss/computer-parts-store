@@ -26,7 +26,6 @@
     "brand": "AMD",
     "price": 3500,
     "stock": 2,
-    "image": "/product-images/ryzen-3600.jpeg",
     "description": "Cores / Threads: 6 / 12\nClocks: 3.6 GHz to 4.2 GHz\nCache: 3 MB L2 + 32 MB L3\nSocket: AM4\nTDP: 65W\nMemory: DDR4 3200 MHz\nGraphics: No integrated graphics"
   }
 ]
